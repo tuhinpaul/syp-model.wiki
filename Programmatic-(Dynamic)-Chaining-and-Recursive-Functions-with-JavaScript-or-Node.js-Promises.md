@@ -1,4 +1,4 @@
-[comment]: # Programmatic (Dynamic) Chaining and Recursive Functions with JavaScript/Node.js Promises
+## Programmatic (Dynamic) Chaining and Recursive Functions with JavaScript/Node.js Promises
 
 |        |                   |
 | ------ | ----------------- |
