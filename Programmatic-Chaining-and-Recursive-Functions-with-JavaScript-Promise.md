@@ -9,7 +9,9 @@
 ## Table of Contents
 
 **1**. Some notes on JavaScript **Promise** construct
+
 **2**. **Programmatic chaining** of promises
+
 **3**. **Recursive function** using promises
 
 
