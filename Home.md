@@ -1,1 +1,1 @@
-Welcome to the syp-model wiki!
+Check out the tutorial on [Programmatic Chaining and Recursive Functions with JavaScript Promise](https://github.com/tuhinpaul/syp-model/wiki/Programmatic-Chaining-and-Recursive-Functions-with-JavaScript-Promise)
